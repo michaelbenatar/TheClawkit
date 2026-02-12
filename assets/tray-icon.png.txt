@@ -1,0 +1,2 @@
+This is a placeholder for the tray icon.
+You should create a 16x16 or 32x32 PNG icon for the system tray.
